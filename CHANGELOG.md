@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 1.2.0 (2026-12-11)
+
+- Changes the `local-validate` action to validate workflow specifications with the REANA-Workflow-Validator image, so that no REANA server is needed. Adds an optional `validator_image` input to select the image.
+- Changes the `local-run` and `release-docker` actions to use Python 3.12.
+
 ## 1.1.2 (2024-03-18)
 
 - Changes the `local-validate`, `local-run` and `release-docker` actions to update the sub-actions to their latest versions due to Node 16 deprecation.
