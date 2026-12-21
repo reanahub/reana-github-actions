@@ -13,7 +13,6 @@ repositories.
 
 - validate the REANA specification file of demo examples
 - execute demo examples
-- build and publish the container images of REANA's cluster components
 
 ## Usage
 
