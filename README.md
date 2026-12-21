@@ -25,7 +25,7 @@ validate:
   runs-on: ubuntu-24.04
   steps:
     - name: Checkout
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
 
     - name: Validate workflow spec
       uses: reanahub/reana-github-actions/local-validate@v1
