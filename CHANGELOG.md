@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 1.3.0 (2026-12-21)
+
+- Changes the `local-validate` and `local-run` actions to update the Checkout and Python sub-actions to their latest versions due to Node 20 deprecation.
+- Removes the `release-docker` action, because REANA component image releases are usually handled via the `reana-dev` helper script.
+
 ## 1.2.0 (2026-12-11)
 
 - Changes the `local-validate` action to validate workflow specifications with the REANA-Workflow-Validator image, so that no REANA server is needed. Adds an optional `validator_image` input to select the image.
