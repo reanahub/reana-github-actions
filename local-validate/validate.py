@@ -56,14 +56,14 @@ def main():
     try:
         report = validate_serialized_spec(load_specification(sys.argv[1]), POLICY)
     except (Exception, SystemExit) as error:
-        sys.exit(f"  -> ERROR: {error}")
+        sys.exit(f"Error: {error}")
     for warning in report["warnings"]:
-        print(f"  -> WARNING: {warning['message']}")
+        print(f"Warning: {warning['message']}", file=sys.stderr)
     for error in report["errors"]:
-        print(f"  -> ERROR: {error['message']}")
+        print(f"Error: {error['message']}", file=sys.stderr)
     if not report["valid"]:
-        sys.exit(1)
-    print("  -> SUCCESS: Valid REANA specification file.")
+        sys.exit(f"Error: {sys.argv[1]} is not a valid REANA specification.")
+    print("Valid REANA specification file.")
 
 
 if __name__ == "__main__":
