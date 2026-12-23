@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.4.0 (2026-12-23)
+
+- Changes the `local-validate` action to show each specification file as a heading, warnings and errors as `Warning:` and `Error:` lines, and the verdict as a regular line, harmonising output formatting with `reana-client validate`.
+
 ## 1.3.0 (2026-12-21)
 
 - Changes the `local-validate` and `local-run` actions to update the Checkout and Python sub-actions to their latest versions due to Node 20 deprecation.
